@@ -1,6 +1,8 @@
-Script - Written by WiseWizard 
+Story Script Draft 1
+Written by WiseWizard 
+Edited by ThreeEyedVenelope
 
-* = SFX
+*italics* = SFX
 ^^ Hubble's Thoughts/narrative for progression 
 "" = Dialogue
 Each light turns off for about 2-3 seconds
@@ -20,42 +22,78 @@ Hubble exits Cryogenic chambers
 *Que ambient background sounds*
 
 Hubble enters Hallway A and investigates valve next to burst pipe
+
 ^^I need to grab my tools. They should be upstairs next to my bed.^^
+
 Hubble climbs ladder
+
 *Metal clanking sounds*
+
 Hubble finds toolbox next to bed
+
 Hubble notices a dry flaky red substance on one of his wrenches
+
 ^^Damn, looks like my tools are starting to rust already.^^
+
 Hubble climbs ladder down
+
 Hubble repairs the busted pressure valve
+
 Lights shut off for 2 - 3 seconds
+
 *Ominous noises occur*
+
 *Whirring sounds of lights turning back on*
+
 Lights turn on
+
 A dead body is on the floor near Hubble
+
 Hubble:"W-what the hell! J-Jackson?"
+
 ^^I need to get to the bridge and call for help.^^
-Hubble exits Stairway A and searches for the Bridge
-Hubble reaches the bridge and interacts with comms array
+
+Hubble exits Stairway A and searches for the Bridge.
+
+Hubble reaches the bridge and interacts with comms array.
+
 Hubble: "Hello can anyone.. What? Why isn't this working?"
+
 Onboard AI: "It seems that there is insuficient power to the communications array. Please proceed
 to Level 1 Engine Room, and re-route energy to power the communications array."
+
 ^^Out of all times for their to be a shortage, why now?^^
+
 Hubble returns to Engine room
+
 *Whirs of engine in background*
+
 Hubble attempts to fix short
+
 *Spark sfx*
+
 All lights shut off
+
 *Engine turning off*
+
 *Ominous sfx*
+
 Lights flicker on
+
 *Flicker sounds*
+
 A shadow figure shows up at edge of screen 
+
 Lights turn steady
+
 Shadow figure is gone
+
 Another dead body shows up
+
 Hubble: "Oh no. Not Ramirez too. Fuck!"
+
 ^^I gotta call for help now!^^
+
 Hubble returns to bridge
 Hubble presses button to send transmission
 Hubble: "God damn it what now!"
