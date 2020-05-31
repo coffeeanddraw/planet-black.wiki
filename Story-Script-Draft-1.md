@@ -1,4 +1,4 @@
-Script
+Script - Written by WiseWizard 
 
 * = SFX
 ^^ Hubble's Thoughts/narrative for progression 
@@ -8,11 +8,17 @@ Each light turns off for about 2-3 seconds
 Scene : Cryostasis Chambers
 
 *Slow hiss*
+
 Engineer Hubble exits his pod after being released
+
 Onboard AI: "Danger, pressure levels have exceeded the recommended safety range. Engineer Hubble please report to Level 1, Hallway A and return pressure levels to a safe value."
+
 Hubble exits Cryogenic chambers
+
 *Loud hissing air sounds*
+
 *Que ambient background sounds*
+
 Hubble enters Hallway A and investigates valve next to burst pipe
 ^^I need to grab my tools. They should be upstairs next to my bed.^^
 Hubble climbs ladder
