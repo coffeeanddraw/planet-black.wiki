@@ -1,6 +1,6 @@
 Story Script Draft 1
 Written by WiseWizard 
-Edited by ThreeEyedVenelope
+Edited by CATTATONICAT
 
 *italics* = SFX
 ^^ Hubble's Thoughts/narrative for progression 
