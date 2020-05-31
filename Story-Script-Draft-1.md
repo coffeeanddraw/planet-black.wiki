@@ -95,54 +95,90 @@ Hubble: "Oh no. Not Ramirez too. Fuck!"
 ^^I gotta call for help now!^^
 
 Hubble returns to bridge
+
 Hubble presses button to send transmission
+
 Hubble: "God damn it what now!"
+
 Onboard AI: You need the captains keycard in order to send a transmission.
+
 Hubble: "Well I don't have the keycard. Can you override the permission and let me send an SOS."
+
 Onboard AI: "I'm sorry, but I'm afraid I can not do that Engineer Hubble. Only Captain Thompson is authorized to give
 me an override command."
+
 ^^Useless piece of junk.^^
+
 ^^We aren't allowed to bring in our keycards to the cryo pods. Maybe I can still find it somewhere.^^
+
 ------------------------------------------------------------------------------------------------------------------
+
 Hubble looks searches for the keycard and finds it in the mess hall
+
 Hubble returns and uses key card
+
 *Static noises*
+
 Hubble: "Maday Maday this is the UTF Aldrin. We are in Sector 3 near the Haydes Cluster. My crewmates are dying and 
 I don't know who or what is killing them. Please we need-"
+
 Lights turn off
+
 *creepy ambiant music*
+
 Lights turn back on
+
 Another body appears on the ground with shadow figure towards the AI room at edge of camera.
+
 *Chase music*
-Shadow figure chases after Hubble
-Hubble escapes
-Hubble walks into mess hall
+
+Shadow figure chases after Hubble.
+
+Hubble escapes and walks into a mess hall. 
+
 Onboard AI: "Cryostasis pod 5 wake up sequence has been initiated."
+
 ^^Ramirez, Jackson, and now Thompson. I need to get there quick before that thing kills Davis too.^^
+
 Hubble returns to Cryostasis Chamber sees the pod with air hissing from the sides
+
 *Loud hissing noises*
+
 Lights turn off
+
 Lights turn on
+
 Pod is open, and a trail of blood leads out of the room
+
 Hubble: "Shit!"
+
 Hubble follows blood trail and sees it leads to a storage room.
+
 Hubble: "Davis are you alive."
+
 Davis: "Hubble is that you? Agh, I think my arm is broken."
+
 Hubble: "What happened to you?"
-Davis: "I'm not sure. I saw you outside my pod and then everything went dark.
- Next thing I know something hits me, and I'm being dragged on the floor."
-Davis: "Can you open the door and get me out?"
+
+Davis: "I'm not sure. I saw you outside my pod and then everything went dark. Next thing I know something hits me, and I'm being dragged on the floor. Can you open the door and get me out?"
+
 Hubble examines door
+
 ^^I don't have my keycard to open storage^^
+
 Hubble: "I can't. I don't have my keycard." 
-Davis:...
-Davis: "Ok, I remember I was updating the AI's database before we went into stasis.
-The pin number should be on my laptop somewhere upstairs"
+
+Davis:"...Ok, I remember I was updating the AI's database before we went into stasis. The pin number should be on my laptop somewhere upstairs"
+
 Hubble: "Why can't you just tell me the pin number?"
+
 Davis: "The pin changes every day so that only the systems admin has access. It's a safety precaution."
+
 Hubble: "I'll get you out of there as fast as I can Davis. Just hold on."
+
 Hubble searches for pin and finds it in Hydroponics
 Lights flicker 
+
 *Cue chase music*
 Shadow chases Hubble
 Hubble escapes
